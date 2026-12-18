@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="lightBg2" cx="50%" cy="40%" r="68%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </radialGradient>
+    <linearGradient id="packBodyLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="bladeLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1e40af"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#lightBg2)"/>
+  <ellipse cx="265" cy="445" rx="180" ry="22" fill="#94a3b8" opacity="0.32"/>
+  <ellipse cx="570" cy="445" rx="140" ry="20" fill="#94a3b8" opacity="0.32"/>
+
+  <!-- 6S LiPo Battery Pack -->
+  <g transform="translate(85,170)">
+    <path d="M300 72 C345 72, 355 110, 385 115" fill="none" stroke="#dc2626" stroke-width="11" stroke-linecap="round"/>
+    <path d="M300 94 C340 94, 348 130, 385 135" fill="none" stroke="#1e293b" stroke-width="11" stroke-linecap="round"/>
+    <rect x="378" y="102" width="46" height="44" rx="7" fill="#facc15" stroke="#ca8a04" stroke-width="2"/>
+    <rect x="404" y="110" width="12" height="10" rx="2" fill="#854d0e"/>
+    <rect x="404" y="128" width="12" height="10" rx="2" fill="#854d0e"/>
+    <rect x="10" y="30" width="295" height="210" rx="18" fill="url(#packBodyLight)" stroke="#475569" stroke-width="2"/>
+    <line x1="12" y1="68" x2="303" y2="68" stroke="#334155" stroke-width="1.5"/>
+    <line x1="12" y1="106" x2="303" y2="106" stroke="#334155" stroke-width="1.5"/>
+    <line x1="12" y1="144" x2="303" y2="144" stroke="#334155" stroke-width="1.5"/>
+    <line x1="12" y1="182" x2="303" y2="182" stroke="#334155" stroke-width="1.5"/>
+    <rect x="34" y="54" width="246" height="16" rx="4" fill="#ea580c"/>
+    <rect x="34" y="84" width="160" height="8" rx="4" fill="#3b82f6"/>
+    <rect x="34" y="102" width="110" height="6" rx="3" fill="#94a3b8"/>
+    <g transform="translate(34,158)">
+      <rect x="0" y="0" width="32" height="52" rx="5" fill="#3b82f6"/>
+      <rect x="42" y="0" width="32" height="52" rx="5" fill="#3b82f6"/>
+      <rect x="84" y="0" width="32" height="52" rx="5" fill="#3b82f6"/>
+      <rect x="126" y="0" width="32" height="52" rx="5" fill="#3b82f6"/>
+      <rect x="168" y="0" width="32" height="52" rx="5" fill="#ea580c"/>
+      <rect x="210" y="0" width="32" height="52" rx="5" fill="#ea580c"/>
+    </g>
+  </g>
+
+  <!-- Tri-Blade Propeller -->
+  <g transform="translate(575,285)">
+    <g transform="rotate(-18)">
+      <path d="M0 0 C-26 -55, -18 -135, 6 -165 C28 -150, 26 -62, 10 -8 Z" fill="url(#bladeLight)" opacity="0.9"/>
+    </g>
+    <g transform="rotate(102)">
+      <path d="M0 0 C-26 -55, -18 -135, 6 -165 C28 -150, 26 -62, 10 -8 Z" fill="url(#bladeLight)" opacity="0.9"/>
+    </g>
+    <g transform="rotate(222)">
+      <path d="M0 0 C-26 -55, -18 -135, 6 -165 C28 -150, 26 -62, 10 -8 Z" fill="url(#bladeLight)" opacity="0.9"/>
+    </g>
+    <circle cx="0" cy="0" r="26" fill="#1e293b" stroke="#ea580c" stroke-width="3"/>
+    <circle cx="0" cy="0" r="10" fill="#f8fafc" stroke="#2563eb" stroke-width="2"/>
+  </g>
+</svg>
